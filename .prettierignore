@@ -1,0 +1,8 @@
+**/build/
+**/dist/
+**/.docusaurus/
+**/.mf/
+**/.husky/_/
+**/@mf-types/
+node_modules/
+package-lock.json
